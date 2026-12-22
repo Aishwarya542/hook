@@ -12,7 +12,7 @@ pipeline {
         stage('Build and test') {
             steps {
                 echo 'Checking Python application'
-                bat 'python app.py'
+                bat 'C:\\Users\\Aishwarya Y\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe app.py'
             }
         }
 
