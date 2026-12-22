@@ -11,8 +11,8 @@ pipeline {
 
         stage('Build and test') {
             steps {
-                echo 'Checking Python application'
-                bat 'C:\\Users\\Aishwarya Y\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe app.py'
+                echo 'Checking java application'
+                bat 'java app.java'
             }
         }
 
@@ -21,7 +21,7 @@ pipeline {
         stage('check code verifyability') {
             steps {
                echo 'checking pipeline..'
-              bat 'echo " python pipeline executed successfully" '
+              bat 'echo " java pipeline executed successfully" '
             }
         }
     }
